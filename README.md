@@ -4,6 +4,8 @@ English | [中文](README.zh.md)
 
 [![npm version](https://img.shields.io/npm/v/dsh-command-code-review)](https://www.npmjs.com/package/dsh-command-code-review) [![GitHub release](https://img.shields.io/github/v/release/JasonFreeLab/dsh-command-code-review)](https://github.com/JasonFreeLab/dsh-command-code-review/releases) [![License](https://img.shields.io/npm/l/dsh-command-code-review)](./LICENSE)
 
+> **⚠️ Archived — no longer maintained.** This project is archived and will not receive further updates. The repository is read-only and issue/PR tracking is closed. The existing code remains available under the MIT License (clone or fork it if you still need it); the last published npm version can still be installed.
+
 A [DSH](https://github.com/deepseek-ai/deepseek-harness) (DeepSeek Harness) slash-command bundle that runs a full code review — configurable review lenses with per-finding confidence and severity scoring, for both pull requests and local code.
 
 > `/code-review` slash command for DeepSeek Harness — self-contained plugin bundle, installable into any dsh profile.

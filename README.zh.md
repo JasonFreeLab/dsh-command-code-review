@@ -4,6 +4,8 @@
 
 [![npm version](https://img.shields.io/npm/v/dsh-command-code-review)](https://www.npmjs.com/package/dsh-command-code-review) [![GitHub release](https://img.shields.io/github/v/release/JasonFreeLab/dsh-command-code-review)](https://github.com/JasonFreeLab/dsh-command-code-review/releases) [![License](https://img.shields.io/npm/l/dsh-command-code-review)](./LICENSE)
 
+> **⚠️ 已归档 —— 不再维护。** 本项目已归档，不再接收更新。仓库为只读状态，Issue 与 PR 已关闭。现有代码仍按 MIT 许可证提供（如仍需使用可自行克隆或分叉），npm 上最后发布的版本仍可安装。
+
 [DSH](https://github.com/deepseek-ai/deepseek-harness)（DeepSeek Harness）斜杠命令 bundle：一个 `/code-review` 命令即可对拉取请求或本地代码做完整代码审查 —— 可配置审查视角、逐发现置信度与严重度打分。
 
 > `/code-review` 斜杠命令插件：自包含 bundle，可安装到任意 dsh profile。
